@@ -48,7 +48,7 @@
     "stylelint-scss": "^6.12.1"
   },
   "dependencies": {
-    "glob": "^14.0.6"
+    "glob": "^15.0.14"
   },
   "overrides": {
     "glob": "$glob",
